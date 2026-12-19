@@ -26,4 +26,4 @@ Headless simulation prototype (tribe of five, 14 foods, eight nutrients, scurvy)
 
 ## Links
 - Spec: ARCHITECTURE.md, docs/
-- Planning: (to add)
+- Planning: Claude project "Game Development" · Muse side chat "3D Game Dev - Muse Code" · Process: https://github.com/Tadpole8809/TadsWorkshop
