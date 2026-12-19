@@ -1,6 +1,8 @@
 ---
 project: Tad's Larder
 phase: build
+builder: none
+branch:
 updated: 2026-12-18
 app:
 summary: A nutrition-education god game in Godot 4: learn which foods supply which nutrients.
