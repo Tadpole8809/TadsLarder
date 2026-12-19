@@ -1,5 +1,5 @@
 ---
-project: Larder of the Gods
+project: Tad's Larder
 phase: build
 updated: 2026-12-18
 app:
